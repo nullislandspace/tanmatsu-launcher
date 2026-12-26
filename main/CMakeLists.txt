@@ -70,6 +70,7 @@ idf_component_register(
 		"menu/charger_current.c"
 		"menu/menu_filebrowser.c"
 		"menu/menu_hardware_test.c"
+		"menu/menu_radio_apps.c"
 		"menu/menu_brightness.c"
 		"menu/settings_repository.c"
 		"menu/settings_lora.c"
@@ -81,6 +82,7 @@ idf_component_register(
 		"radio_ota.c"
 		"lora_settings_handler.c"
 		"radio_system_protocol_client.c"
+		"radio_badgelink_protocol_client.c"
 
 		# Tests
 		"hardware_test/test_keyboard_stuck_keys.c"
